@@ -1,4 +1,4 @@
-# Steps to release a new version
+## Steps to release a new version
 * Update the version in the documentation files.
 * Create a new release on GitHub: https://github.com/graphql-java-kickstart/graphql-java-tools/releases
 * Go to Travis and select `More options > Trigger build` on `master`

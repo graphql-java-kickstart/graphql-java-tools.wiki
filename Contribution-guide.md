@@ -1,4 +1,9 @@
-# Code style
+# Contribution guide
+
+## Language
+The project uses Kotlin unless using Java is absolutely necessary.
+
+## Code style
 
 The project uses [Google's Java code style](https://github.com/google/styleguide).
 

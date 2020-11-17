@@ -2,7 +2,7 @@
 * Update the version in the documentation files.
 * Create a new release on GitHub: https://github.com/graphql-java-kickstart/graphql-java-tools/releases
 * Go to Travis and select `More options > Trigger build` on `master`
-* Add the following version number to the **Custom Config** screen
+* Add the following environment variable to the **Custom Config** screen
 ```
 env:
   - RELEASE=true

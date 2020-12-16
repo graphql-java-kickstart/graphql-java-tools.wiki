@@ -1,5 +1,5 @@
 ## Steps to release a new version
-* (Optionaly) set the release version in the pom file, it should end with `SNAPSHOT`
+* (Optionally) set the release version in the pom file, it should end with `SNAPSHOT`
 * Update the version in the documentation files
 * Go to Travis and select `More options > Trigger build` on `master`
 * Add the following environment variable to the **Custom Config** screen

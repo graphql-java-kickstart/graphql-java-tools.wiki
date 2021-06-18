@@ -1,3 +1,9 @@
+# NoClassDefFoundError when using Spring Boot
+
+If you're using graphl-java-tools with Spring Boot version lower than 2.2 you need to set the kotlin.version in your Spring Boot project explicitly to version 1.3.70, because Spring Boot Starter parent currently overrides it with a 1.2.* version of Kotlin. graphql-java-tools requires 1.3.* however because of its coroutine support. If you don't override this version you will run into a NoClassDefFoundError.
+
+Spring Boot team has indicated the Kotlin version will be upgraded to 1.3 in Spring Boot 2.2.
+
 # Upload scalars within input objects cannot be parsed
 
 Scalars work fine by themselves (or in an array) but not if they are defined as a field on an input object. This is because input objects can be arbitrarily complex and so they are parsed using a Jackson object mapper. If for some reason the default mapper doesn't know how to parse that scalar it will fail. For most scalars, this can be worked around by providing an `StdDeserializer` with the mapper via the `objectMapperProvider` option. However, for the Upload scalar, which is often mapped to a Spring `Part` or `MultipartFile` this is becomes tricky because there is no standard way to instantiate these objects manually. And so, mocks are the best option available in this case. [A full working example is provided here.](https://gist.github.com/oryan-block/7630eb6d352778164c7fbdbb45e24265) 
